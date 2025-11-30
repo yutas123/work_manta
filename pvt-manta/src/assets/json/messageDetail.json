@@ -1,0 +1,24 @@
+{
+  "type": false,
+  "key": "123456789ABC",
+  "isLike": true,
+  "date": "2024-06-16 10:02",
+  "title": "学校連絡タイトル",
+  "body": "詳細画面の文字列が返却。詳細画面の文字列が返却。詳細画面の文字列が返却",
+  "isFile": true,
+  "file": [
+    {
+      "name": "学級通信8月号.pdf",
+      "url": "https://www.google.co.jp"
+    },
+    {
+      "name": "学級通信9月号.pdf",
+      "url": "https://www.yahoo.co.jp"
+    }
+  ],
+  "que": {
+    "isLimit": false,
+    "isDone": true,
+    "limitDate": "2024-12-31 10:00"
+  }
+}

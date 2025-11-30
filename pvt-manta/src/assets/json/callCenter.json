@@ -1,0 +1,14 @@
+{
+  "officeHours": {
+    "weekday": {
+      "start": "8:00",
+      "end": "22:00"
+    },
+    "holiday": {
+      "start": "9:00",
+      "end": "20:00"
+    }
+  },
+  "termsUrl": "https://390390.jp/terms/parent/",
+  "tel": "0120-454-992"
+}

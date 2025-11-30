@@ -1,0 +1,19 @@
+{
+  "date": "2024-12-02",
+  "day": 1,
+  "items": {
+    "key": "1234567890ABC",
+    "recode": [
+      {
+        "label": "体温",
+        "value": "36.5℃"
+      },
+      {
+        "label": "喉の痛み",
+        "value": "あり"
+      }
+    ],
+    "isEdit": false,
+    "isCheck": true
+  }
+}

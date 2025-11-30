@@ -1,0 +1,110 @@
+{
+  "isHealth": true,
+  "date": "2024-07-23",
+  "limitTime": "10:00",
+  "items": [
+    {
+      "isReq": true,
+      "pattern": 3,
+      "hasFreearea": false,
+      "que": {
+        "label": "体温",
+        "value": "1"
+      },
+      "choices": [
+        {
+          "label": "35.5度",
+          "value": "35.5"
+        },
+        {
+          "label": "35.6度",
+          "value": "35.6"
+        },
+        {
+          "label": "35.7度",
+          "value": "35.7"
+        },
+        {
+          "label": "35.8度",
+          "value": "35.8"
+        },
+        {
+          "label": "35.9度",
+          "value": "35.9"
+        },
+        {
+          "label": "36.0度",
+          "value": "36.0"
+        },
+        {
+          "label": "36.1度",
+          "value": "36.1"
+        }
+      ],
+      "done": {
+        "value": [],
+        "freearea": null
+      }
+    },
+    {
+      "isReq": true,
+      "pattern": 0,
+      "hasFreearea": true,
+      "que": {
+        "label": "咳",
+        "value": "2"
+      },
+      "choices": [
+        {
+          "label": "なし",
+          "value": "21"
+        },
+        {
+          "label": "あり",
+          "value": "22"
+        }
+      ],
+      "done": {
+        "value": [],
+        "freearea": "自由記述欄の入力文字列"
+      }
+    },
+    {
+      "isReq": false,
+      "pattern": 1,
+      "hasFreearea": false,
+      "que": {
+        "label": "喉の痛み",
+        "value": "3"
+      },
+      "choices": [
+        {
+          "label": "なし",
+          "value": "31"
+        },
+        {
+          "label": "あり",
+          "value": "32"
+        }
+      ],
+      "done": {
+        "value": [],
+        "freearea": null
+      }
+    },
+    {
+      "isReq": false,
+      "pattern": 2,
+      "hasFreearea": false,
+      "que": {
+        "label": "自由記述",
+        "value": "4"
+      },
+      "choices": null,
+      "done": {
+        "value": ["自由記述の回答済文字列"],
+        "freearea": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "isScholl": true,
+  "date": "2024-07-23",
+  "items": [
+    {
+      "label": {
+        "name": "欠席",
+        "value": "1"
+      },
+      "choices": [
+        {
+          "name": "病気の為",
+          "value": "11"
+        },
+        {
+          "name": "私用の為",
+          "value": "12"
+        }
+      ],
+      "description": "本日の場合は9:00まで",
+      "freearea": {
+        "isUse": true,
+        "characterLimit": 10
+      }
+    },
+    {
+      "label": {
+        "name": "遅刻",
+        "value": "2"
+      },
+      "choices": [
+        {
+          "name": "病気の為",
+          "value": "21"
+        },
+        {
+          "name": "私用の為",
+          "value": "22"
+        }
+      ],
+      "description": "当日9:00まで",
+      "freearea": true
+    },
+    {
+      "label": {
+        "name": "バスの利用",
+        "value": "3"
+      },
+      "choices": [
+        {
+          "name": "病気の為",
+          "value": "31"
+        },
+        {
+          "name": "私用の為",
+          "value": "32"
+        }
+      ],
+      "description": "利用1日前の9:00まで",
+      "freearea": true
+    }
+  ],
+  "done": {
+    "items": 1,
+    "choices": "12",
+    "description": "本日の場合は9:00まで",
+    "freearea": "本日の場合は9:00まで!!!",
+    "period": ["2024-12-25 10:00", "2024-12-31 10:00"]
+  }
+}

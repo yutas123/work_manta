@@ -1,0 +1,30 @@
+{
+  "name": "小比類巻さくら",
+  "school": "さくらヶ丘小学校",
+  "choices": [
+    {
+      "label": "本人",
+      "description": "児童生徒本人のみが選択してください。\n本人宛の通知等を送付します。",
+      "value": 1,
+      "hasEntryKey": false
+    },
+    {
+      "label": "保護者",
+      "description": "児童生徒の保護者(両親など)のみが選択してください。\n重要なやり取りを行う場合もありますので、本人や保護者以外の親族等は登録しないでください。",
+      "value": 2,
+      "hasEntryKey": true
+    },
+    {
+      "label": "その他",
+      "description": "本人、保護者以外の親族の方はこちらを選択してください。",
+      "value": 3,
+      "hasEntryKey": false
+    }
+  ],
+  "type": 0,
+  "link": "/message/",
+  "done": {
+    "choice": "",
+    "entryKey": ""
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "year": "2024",
+  "month": "12",
+  "items": [
+    {
+      "date": "1",
+      "day": 0,
+      "recode": []
+    },
+    {
+      "date": "2",
+      "day": 1,
+      "recode": [
+        {
+          "key": "1234567890ABC",
+          "title": "欠席",
+          "isCheck": true,
+          "isReply": true
+        },
+        {
+          "key": "2345678901ABC",
+          "title": "バス利用",
+          "isCheck": false,
+          "isReply": false
+        }
+      ]
+    },
+    {
+      "date": "3",
+      "day": 2,
+      "recode": [
+        {
+          "key": "3456789012ABC",
+          "title": "欠席",
+          "isCheck": true,
+          "isReply": false
+        },
+        {
+          "key": "4567890123ABC",
+          "title": "バス利用",
+          "isCheck": false,
+          "isReply": true
+        }
+      ]
+    },
+    {
+      "date": "4",
+      "day": 3,
+      "recode": []
+    },
+    {
+      "date": "5",
+      "day": 4,
+      "recode": []
+    },
+    {
+      "date": "6",
+      "day": 5,
+      "recode": []
+    },
+    {
+      "date": "7",
+      "day": 6,
+      "recode": []
+    },
+    {
+      "date": "8",
+      "day": 0,
+      "recode": []
+    },
+    {
+      "date": "9",
+      "day": 1,
+      "recode": []
+    },
+    {
+      "date": "10",
+      "day": 2,
+      "recode": []
+    },
+    {
+      "date": "11",
+      "day": 3,
+      "recode": []
+    },
+    {
+      "date": "12",
+      "day": 4,
+      "recode": []
+    },
+    {
+      "date": "13",
+      "day": 5,
+      "recode": []
+    },
+    {
+      "date": "14",
+      "day": 6,
+      "recode": []
+    },
+    {
+      "date": "15",
+      "day": 0,
+      "recode": []
+    },
+    {
+      "date": "16",
+      "day": 1,
+      "recode": []
+    },
+    {
+      "date": "17",
+      "day": 2,
+      "recode": []
+    },
+    {
+      "date": "18",
+      "day": 3,
+      "recode": []
+    },
+    {
+      "date": "19",
+      "day": 4,
+      "recode": []
+    },
+    {
+      "date": "20",
+      "day": 5,
+      "recode": []
+    },
+    {
+      "date": "21",
+      "day": 6,
+      "recode": []
+    },
+    {
+      "date": "22",
+      "day": 0,
+      "recode": []
+    },
+    {
+      "date": "23",
+      "day": 1,
+      "recode": []
+    },
+    {
+      "date": "24",
+      "day": 2,
+      "recode": []
+    },
+    {
+      "date": "25",
+      "day": 3,
+      "recode": []
+    },
+    {
+      "date": "26",
+      "day": 4,
+      "recode": []
+    },
+    {
+      "date": "27",
+      "day": 5,
+      "recode": []
+    },
+    {
+      "date": "28",
+      "day": 6,
+      "recode": []
+    },
+    {
+      "date": "29",
+      "day": 0,
+      "recode": []
+    },
+    {
+      "date": "30",
+      "day": 1,
+      "recode": []
+    },
+    {
+      "date": "31",
+      "day": 2,
+      "recode": []
+    }
+  ]
+}

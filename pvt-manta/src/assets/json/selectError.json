@@ -1,0 +1,6 @@
+{
+  "message": "必要なデータが登録できていないため、機能は現在利用できません。\n文字列が返却",
+  "isSignin": true,
+  "isErr": false,
+  "link": "/message/"
+}

@@ -1,0 +1,32 @@
+{
+  "isAll": false,
+  "accounts": [
+    {
+      "key": "1234567890ABC",
+      "name": "小比類巻さくら",
+      "nickName": "さくら",
+      "school": "さくらが丘小学校",
+      "color": "#0072D3",
+      "noCheck": 0,
+      "isCurrent": true
+    },
+    {
+      "key": "2345678901ABC",
+      "name": "小比類巻うめこ",
+      "nickName": "",
+      "school": "さくらが丘小学校",
+      "color": "#59B7FF",
+      "noCheck": 10,
+      "isCurrent": false
+    },
+    {
+      "key": "3456789012ABC",
+      "name": "小比類巻光一郎",
+      "nickName": "",
+      "school": "さくらが丘中学校",
+      "color": "#2BB9B9",
+      "noCheck": 0,
+      "isCurrent": false
+    }
+  ]
+}

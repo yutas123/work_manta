@@ -1,0 +1,48 @@
+{
+  "account": "小比類巻さくら",
+  "key": "1234567890ABC",
+  "school": "さくらヶ丘小学校",
+  "nickName": "入力済の表示名が返却",
+  "colors": [
+    {
+      "code": "#0072D3",
+      "isCurrent": false
+    },
+    {
+      "code": "#59B7FF",
+      "isCurrent": false
+    },
+    {
+      "code": "#2BB9B9",
+      "isCurrent": false
+    },
+    {
+      "code": "#6FB92B",
+      "isCurrent": false
+    },
+    {
+      "code": "#F6AB00",
+      "isCurrent": false
+    },
+    {
+      "code": "#C375EB",
+      "isCurrent": false
+    },
+    {
+      "code": "#EC79AC",
+      "isCurrent": true
+    },
+    {
+      "code": "#FA6557",
+      "isCurrent": false
+    },
+    {
+      "code": "#B9692B",
+      "isCurrent": false
+    },
+    {
+      "code": "#9E9E9E",
+      "isCurrent": false
+    }
+  ]
+}

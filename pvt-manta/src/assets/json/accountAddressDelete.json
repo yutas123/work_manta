@@ -1,0 +1,27 @@
+{
+  "account": "小比類巻たろう",
+  "school": "さくらヶ丘小学校",
+  "message": "メッセージの文字列が返却",
+  "choices": [
+    {
+      "label": "hok・・・",
+      "alert": "通知文が返却0",
+      "value": "1"
+    },
+    {
+      "label": "hok2・・・",
+      "alert": "通知文が返却1",
+      "value": "2"
+    },
+    {
+      "label": "hok3・・・",
+      "alert": "",
+      "value": "3"
+    },
+    {
+      "label": "hok4・・・",
+      "alert": "",
+      "value": "4"
+    }
+  ]
+}

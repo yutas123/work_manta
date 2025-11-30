@@ -1,0 +1,357 @@
+{
+  "messages": [
+    {
+      "key": "1234567890ABC",
+      "type": 0,
+      "name": "小比類巻さくら",
+      "title": "通常連絡 未読/開封確認あり",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": null,
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": false,
+      "isOpen": true,
+      "isLike": false,
+      "isAnswer": null,
+      "answerLimit": null,
+      "isExpire": null,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 0,
+      "name": "小比類巻さくら",
+      "title": "通常連絡 未読/開封確認なし",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": null,
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": false,
+      "isOpen": false,
+      "isLike": false,
+      "isAnswer": null,
+      "answerLimit": null,
+      "isExpire": null,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 0,
+      "name": "小比類巻さくら",
+      "title": "通常連絡 既読/開封確認あり",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": null,
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": true,
+      "isOpen": true,
+      "isLike": false,
+      "isAnswer": null,
+      "answerLimit": null,
+      "isExpire": null,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 0,
+      "name": "小比類巻さくら",
+      "title": "通常連絡 既読/開封確認なし",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": null,
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": true,
+      "isOpen": false,
+      "isLike": false,
+      "isAnswer": null,
+      "answerLimit": null,
+      "isExpire": null,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 1,
+      "name": "小比類巻さくら",
+      "title": "アンケート 期限内 未読/未回答",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": "2024-11-30 11:00",
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": false,
+      "isOpen": null,
+      "isLike": false,
+      "isAnswer": null,
+      "answerLimit": "2024-11-30 11:00",
+      "isExpire": true,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 1,
+      "name": "小比類巻さくら",
+      "title": "アンケート 期限内 既読/未回答",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": "2024-11-30 11:00",
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": true,
+      "isOpen": null,
+      "isLike": false,
+      "isAnswer": null,
+      "answerLimit": "2024-11-30 11:00",
+      "isExpire": true,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 1,
+      "name": "小比類巻さくら",
+      "title": "アンケート 期限内 既読/回答済",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": "2024-11-30 11:00",
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": true,
+      "isOpen": null,
+      "isLike": false,
+      "isAnswer": true,
+      "answerLimit": "2024-11-30 11:00",
+      "isExpire": true,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 1,
+      "name": "小比類巻さくら",
+      "title": "アンケート 期限切れ 未読/未回答",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": "2024-11-30 11:00",
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": false,
+      "isOpen": null,
+      "isLike": false,
+      "isAnswer": null,
+      "answerLimit": "2024-11-30 11:00",
+      "isExpire": false,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 1,
+      "name": "小比類巻さくら",
+      "title": "アンケート 期限切れ 既読/未回答",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": "2024-11-30 11:00",
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": true,
+      "isOpen": null,
+      "isLike": false,
+      "isAnswer": null,
+      "answerLimit": "2024-11-30 11:00",
+      "isExpire": false,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 1,
+      "name": "小比類巻さくら",
+      "title": "アンケート 期限切れ 既読/回答済",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": "2024-11-30 11:00",
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": true,
+      "isOpen": null,
+      "isLike": false,
+      "isAnswer": true,
+      "answerLimit": "2024-11-30 11:00",
+      "isExpire": false,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 2,
+      "name": "小比類巻さくら",
+      "title": "安否確認 期限内 未読/未回答",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": "2024-11-30 11:00",
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": false,
+      "isOpen": null,
+      "isLike": false,
+      "isAnswer": null,
+      "answerLimit": "2024-11-30 11:00",
+      "isExpire": true,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 2,
+      "name": "小比類巻さくら",
+      "title": "安否確認 期限内 既読/未回答",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": "2024-11-30 11:00",
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": true,
+      "isOpen": null,
+      "isLike": false,
+      "isAnswer": null,
+      "answerLimit": "2024-11-30 11:00",
+      "isExpire": true,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 2,
+      "name": "小比類巻さくら",
+      "title": "安否確認 期限内 既読/回答済",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": "2024-11-30 11:00",
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": true,
+      "isOpen": null,
+      "isLike": false,
+      "isAnswer": true,
+      "answerLimit": "2024-11-30 11:00",
+      "isExpire": true,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 2,
+      "name": "小比類巻さくら",
+      "title": "安否確認 期限切れ 未読/未回答",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": "2024-11-30 11:00",
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": false,
+      "isOpen": null,
+      "isLike": false,
+      "isAnswer": null,
+      "answerLimit": "2024-11-30 11:00",
+      "isExpire": false,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 2,
+      "name": "小比類巻さくら",
+      "title": "安否確認 期限切れ 既読/未回答",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": "2024-11-30 11:00",
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": true,
+      "isOpen": null,
+      "isLike": false,
+      "isAnswer": null,
+      "answerLimit": "2024-11-30 11:00",
+      "isExpire": false,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    },
+    {
+      "key": "1234567890ABC",
+      "type": 2,
+      "name": "小比類巻さくら",
+      "title": "安否確認 期限切れ 既読/回答済",
+      "body": {
+        "text": "通常メッセージの文字列が返却。通常メッセージの文字列が返却。通常メッセージの文字列が返却",
+        "isLimit": "2024-11-30 11:00",
+        "file": [
+          "学級通信12月号.pdf",
+          "学級通信11月号.pdf"
+        ]
+      },
+      "isCheck": true,
+      "isOpen": null,
+      "isLike": false,
+      "isAnswer": true,
+      "answerLimit": "2024-11-30 11:00",
+      "isExpire": false,
+      "isDelete": false,
+      "date": "2024-11-30 10:00"
+    }
+  ],
+  "isNext": false
+}

@@ -1,0 +1,60 @@
+{
+  "title": "安否・アンケートタイトル",
+  "repletion": "補足テキストの文字列が返却",
+  "isAnonymous": true,
+  "isLimit": true,
+  "isDone": true,
+  "items": [
+    {
+      "isReq": true,
+      "pattern": 0,
+      "hasFreearea": false,
+      "question": "質問1のタイトルが返却",
+      "choices": [
+        {
+          "label": "10月10日(木)",
+          "value": "1"
+        },
+        {
+          "label": "10月11日(金)",
+          "value": "2"
+        }
+      ],
+      "done": {
+        "value": [],
+        "freearea": null
+      }
+    },
+    {
+      "isReq": true,
+      "pattern": 1,
+      "hasFreearea": true,
+      "question": "質問2のタイトルが返却",
+      "choices": [
+        {
+          "label": "10月10日(木)",
+          "value": "1"
+        },
+        {
+          "label": "10月11日(金)",
+          "value": "2"
+        }
+      ],
+      "done": {
+        "value": [],
+        "freearea": "自由記述欄の入力文字列"
+      }
+    },
+    {
+      "isReq": false,
+      "pattern": 2,
+      "freearea": false,
+      "question": "質問3のタイトルが返却",
+      "choices": null,
+      "done": {
+        "value": ["自由記述の回答済文字列"],
+        "freearea": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "key": "1234567890ABC",
+  "type": 0,
+  "name": "honninno@・・・",
+  "isSignin": true,
+  "alert": {
+    "isAlert": true,
+    "message": "通知文が返却"
+  },
+  "relationship": [
+    {
+      "label": "保護者",
+      "description": "児童生徒の保護者",
+      "value": 1,
+      "signKey": true
+    },
+    {
+      "label": "その他",
+      "description": "保護者以外の親族の方",
+      "value": 3,
+      "signKey": false
+    }
+  ],
+  "selectRelation": "本人"
+}

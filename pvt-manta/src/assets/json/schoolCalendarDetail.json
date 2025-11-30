@@ -1,0 +1,38 @@
+{
+  "date": "2024-12-02",
+  "day": 1,
+  "items": [
+    {
+      "title": "バス利用",
+      "key": "1234567890ABC",
+      "recode": [
+        {
+          "label": "理由",
+          "value": "実家帰省中のため"
+        },
+        {
+          "label": "期間",
+          "value": "2024/12/27〜2024/12/31"
+        }
+      ],
+      "enterDate": "2024-07-24 10:00",
+      "isEdit": false,
+      "isCheck": true,
+      "reply": "承知しました！"
+    },
+    {
+      "title": "欠席",
+      "key": "2345678901ABC",
+      "recode": [
+        {
+          "label": "理由",
+          "value": "ケガ"
+        }
+      ],
+      "enterDate": "2024-07-24 10:00",
+      "isEdit": true,
+      "isCheck": false,
+      "reply": ""
+    }
+  ]
+}

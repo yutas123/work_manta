@@ -1,0 +1,18 @@
+{
+  "message": {
+    "isUse": true,
+    "isCheck": true
+  },
+  "health": {
+    "isUse": true,
+    "isCheck": false
+  },
+  "school": {
+    "isUse": true,
+    "isCheck": false
+  },
+  "room": {
+    "isUse": true,
+    "isCheck": false
+  }
+}

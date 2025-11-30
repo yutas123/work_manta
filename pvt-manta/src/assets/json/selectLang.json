@@ -1,0 +1,54 @@
+{
+  "langs": [
+    {
+      "name": "日本語",
+      "value": "ja",
+      "isSelect": true
+    },
+    {
+      "name": "English",
+      "value": "en",
+      "isSelect": false
+    },
+    {
+      "name": "簡体中文",
+      "value": "zh-cn",
+      "isSelect": false
+    },
+    {
+      "name": "繁体中文",
+      "value": "zh-tw",
+      "isSelect": false
+    },
+    {
+      "name": "한국어",
+      "value": "ko",
+      "isSelect": false
+    },
+    {
+      "name": "Português",
+      "value": "pt",
+      "isSelect": false
+    },
+    {
+      "name": "Español",
+      "value": "es",
+      "isSelect": false
+    },
+    {
+      "name": "Filipino",
+      "value": "fil",
+      "isSelect": false
+    },
+    {
+      "name": "Tiếng Việt",
+      "value": "vi",
+      "isSelect": false
+    },
+    {
+      "name": "bahasa Indonesia",
+      "value": "id",
+      "isSelect": false
+    }
+  ]
+}

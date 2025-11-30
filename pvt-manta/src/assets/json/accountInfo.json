@@ -1,0 +1,46 @@
+{
+  "account": "小比類巻さくら",
+  "key": "1234567890ABC",
+  "nickName": "さくら",
+  "school": "さくらヶ丘小学校",
+  "class": "2年3組",
+  "group": [
+    "バレーボール",
+    "サッカー"
+  ],
+  "icon": "#EC79AC",
+  "mailAddressMax": 4,
+  "mailAddress": [
+    {
+      "key": "2345678901ABC",
+      "name": "honnino@mailad・・・",
+      "isSignin": true,
+      "isAlert": true
+    },
+    {
+      "key": "5678901234ABC",
+      "name": "honninonono@mailad・・・",
+      "isSignin": false,
+      "isAlert": true
+    }
+  ],
+  "lineMax": 1,
+  "line": [
+    {
+      "key": "3456789012ABC",
+      "date": "2024-12-02",
+      "isSignin": false,
+      "isAlert": false
+    }
+  ],
+  "appsMax": 4,
+  "apps": [
+    {
+      "key": "4567890123ABC",
+      "device": "iPhone 6s",
+      "date": "2024-05-07",
+      "isSignin": false,
+      "isAlert": false
+    } 
+  ]
+}

@@ -1,0 +1,103 @@
+@use './variables.scss' as *;
+
+// BreakPoint
+@mixin sp {
+  @media screen and (max-width: 767px) {
+    @content;
+  }
+}
+
+@mixin tb {
+  @media screen and (min-width: 768px) {
+    @content;
+  }
+}
+
+// Font
+@mixin font-label-small {
+  font-size: 12px;
+  line-height: 1.5; // 18px
+  font-weight: $font-weight-regular;
+}
+
+@mixin font-label-small-2 {
+  @include font-label-small;
+  font-weight: $font-weight-bold;
+}
+
+@mixin font-label-large {
+  font-size: 14px;
+  line-height: 1.5; // 21px
+  font-weight: $font-weight-regular;
+}
+
+@mixin font-label-large-2 {
+  @include font-label-large;
+  font-weight: $font-weight-bold;
+}
+
+@mixin font-title-small {
+  font-size: 18px;
+  line-height: 1.3; // 23.4px
+  font-weight: $font-weight-regular;
+}
+
+@mixin font-title-small-2 {
+  @include font-title-small;
+  font-weight: $font-weight-bold;
+}
+
+@mixin font-title-large {
+  font-size: 20px;
+  line-height: 1.5; // 30px
+  font-weight: $font-weight-regular;
+}
+
+@mixin font-title-large-2 {
+  @include font-title-large;
+  font-weight: $font-weight-bold;
+}
+
+@mixin font-headline-small {
+  font-size: 22px;
+  line-height: 1.5; // 33px
+  font-weight: $font-weight-regular;
+}
+
+@mixin font-headline-small-2 {
+  @include font-headline-small;
+  font-weight: $font-weight-bold;
+}
+
+@mixin font-headline-large {
+  font-size: 24px;
+  line-height: 1.5; // 36px
+  font-weight: $font-weight-regular;
+}
+
+@mixin font-headline-large-2 {
+  @include font-headline-large;
+  font-weight: $font-weight-bold;
+}
+
+@mixin font-body-small {
+  font-size: 14px;
+  line-height: 1.5; // 21px
+  font-weight: $font-weight-regular;
+}
+
+@mixin font-body-small-2 {
+  @include font-body-small;
+  font-weight: $font-weight-bold;
+}
+
+@mixin font-body-medium {
+  font-size: 16px;
+  line-height: 1.6; // 25.6px
+  font-weight: $font-weight-regular;
+}
+
+@mixin font-body-medium-2 {
+  @include font-body-medium;
+  font-weight: $font-weight-bold;
+}
